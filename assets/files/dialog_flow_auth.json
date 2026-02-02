@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "flutterstorevisionai-qhfh",
+  "private_key_id": "3297f233796ed6fc057d235e54bf372db9e7f615",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQDcnP7SeQPJrcH3\nuwOMmW57bDlzLzN94NTbMz+73IjHxMWSHVsiLbokZ+wgJ+LMEOuDXiCFmMzfdrjJ\nYPsanMkDtFVKqCQErSONLwGuXyI45Bkk/YNeuRFTsNJBG78aALMGuFY4Wv7fPINo\nX0YUlNnl/eI88mxMgbvBsc0t9RoRW0yVo8EN7Wo2AbyUwz+DZDLfZN4oTCKUuaM9\nJ1GQm2PO5k/KqHkuoaNEJokJT+ay+IaQW+baJui14md1G/GtWOpvVgi1BvYW4WMn\nHOKk+BQlW6NyQaEidmLSQpdwRcba/zcrlaTEZQW24ynIP0zmyhv9b6A5QTjNI3Rx\ncxxNGKBPAgMBAAECggEANe1ajPBv8Ji81WWtlGzdCOaHlJRxLdALuBlq9u0Nsmdz\nNChg4pXy7ntIyQN2+RMZvt7/bCjRy74lpXRDbVnt+S3Xu4wmYc5A5n4bFxjCMM3x\nJ42g00LB7YdHngq+SAjrujTNPrFfpAoSxSyk4NsR+Jp69xL7TihYURy5XwaO/La0\nTe/G8p26mZcQ/ka67jExLLGx1FFdQWPaabdewzA7HACZR4ICpdbV0WAKmAlz/PIA\nh/I2pfvmXjLP92geAXoObsJa0i0MJ8nRNCEguoaNo5rofWI00tMuXz6HT68ao6Pb\n6RjtePMh4mXrlvWRvoXW9T7VctggWrnXnxM0gN9JoQKBgQD5C3C+gQgjtkN4zP/7\nb2IoYwDyRAwdFex2cDMZX2gvU24hEf45rf9DrcRdaaJVv0kLwTK6AIu5crwpSyl/\nBYa2fvGORlqvi+IMe6s7Pj5ErfjW1MTaB1cUJCK3yM1VTAeCmYsyzHZT2UzNeyVA\nkW64RnHtzqKM1NBzJLuXDZ7n5QKBgQDixkhouGoU+MgA1aNJXmi07kAFnoaxJARn\ntbj1OhnbHkdTurjJkoIZZlmKq/MswDKvIO9JOjZw3+0xBlecXrINcjOeOBZYfbwD\nzFNXkhM7ZJWtm/li/ZdUhaYQpUIzxI6AA0s4Fz5bnOdAav9yOHjE41Kq6Thpk0ud\n46am/xx8IwKBgQDtt3nanZeDXwpwWF1PRzZOjpHsrf9SFAct1lMwON1drylD78TW\nkbtCgq8Y6yfE6V10FumwmazFSztHvzLQyBmaQPmZcJZHUiJm//SmC/er3tPTXCy6\nYJ9B3mw1OTql3HietKklx/x6dMTWrmEUjL0+sB83ezG1c7206q8UtC+l8QKBgBsZ\nxx18rHDFKmGvJkxmU+0La+s//qi8vSoHtYrY3q4o+C0xa1PrhlCywpCn6++1KFl1\nfiMqKcdje10YfO/bATxKIZEO8tywaf+qM2uLsXCvnJOayDrkQ2l+b1Id7cNyAfWa\nbyrM3E7meVxhbRWhWg1tfTufk3ZKfAbqZcgfRLAxAoGAMiyh+6Qs5J16tOiDjRx6\nlCQuKDI9tRQCjK+0gKiMfBhvJkpHLoupf7xSvUtWfnLLImiNmI8GU5YG77Un3vYH\n9zeE+EMFsrzGgaPRqbm29bYoj/FrkjytkiytxwmSCid/oDRvU146GCz0GllrKSug\nvatK+RKRmyINXUgWUyaNFSI=\n-----END PRIVATE KEY-----\n",
+  "client_email": "storevisionchatbot@flutterstorevisionai-qhfh.iam.gserviceaccount.com",
+  "client_id": "110460927502470410017",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/storevisionchatbot%40flutterstorevisionai-qhfh.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}
