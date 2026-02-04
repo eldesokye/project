@@ -27,16 +27,12 @@ class HomeModel {
       icon: Icons.person_outlined,
       result: "215",
     ),
-    HomeModel(cardData: "Male vs Female", icon: Icons.compare, result: "60/40"),
-    HomeModel(
-      cardData: "Peak Hour",
-      icon: Icons.timer_outlined,
-      result: "2-3 PM",
-    ),
     HomeModel(
       cardData: "Most Active",
       icon: Icons.location_pin,
       result: "Women",
     ),
+    HomeModel(cardData: "Male count", icon: Icons.male, result: "60/40"),
+    HomeModel(cardData: "Female count", icon: Icons.female, result: "2-3 PM"),
   ];
 }

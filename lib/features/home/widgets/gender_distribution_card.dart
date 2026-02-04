@@ -33,8 +33,8 @@ class GenderDistributionCard extends StatelessWidget {
           Row(
             children: [
               SizedBox(
-                width: 120,
-                height: 120,
+                width: 120.w,
+                height: 120.h,
                 child: PieChart(
                   PieChartData(
                     centerSpaceRadius: 40.r,
@@ -55,12 +55,12 @@ class GenderDistributionCard extends StatelessWidget {
                 ),
               ),
                SizedBox(width: 20.w),
-              const Column(
+               Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
-                  GenderItem(color: AppColors.blue, text: "Male", percent: "60%"),
-                  SizedBox(height: 10),
-                  GenderItem(color: AppColors.colorf6a, text: "Female", percent: "40%"),
+                const  GenderItem(color: AppColors.blue, text: "Male", percent: "60%"),
+                  SizedBox(height: 10.w),
+                 const GenderItem(color: AppColors.colorf6a, text: "Female", percent: "40%"),
                 ],
               )
             ],
@@ -86,10 +86,10 @@ class GenderItem extends StatelessWidget {
   Widget build(BuildContext context) {
     return Row(
       children: [
-        Container(width: 12, height: 12, decoration: BoxDecoration(color: color, shape: BoxShape.circle)),
-        const SizedBox(width: 8),
+        Container(width: 12.w, height: 12.h, decoration: BoxDecoration(color: color, shape: BoxShape.circle)),
+         SizedBox(width: 8.w),
         Text(text),
-        const SizedBox(width: 8),
+         SizedBox(width: 8.w),
         Text(percent, style: const TextStyle(fontWeight: FontWeight.bold)),
       ],
     );

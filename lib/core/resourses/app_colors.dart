@@ -18,6 +18,8 @@ abstract class AppColors {
   static const Color color00b6 = Color(0xff00b6b1);
   static const Color color00b2 = Color(0xff00b1b1);
   static const Color red = Colors.red;
+  static const Color green = Colors.green;
+  static const Color purple = Colors.purple;
 
 
   static const Color transperant = Colors.transparent;

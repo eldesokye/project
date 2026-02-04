@@ -1,4 +1,6 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_screenutil/flutter_screenutil.dart';
+import 'package:project/core/resourses/app_colors.dart';
 import '../../data/alert_model.dart';
 
 class AlertCard extends StatelessWidget {
@@ -22,24 +24,24 @@ class AlertCard extends StatelessWidget {
   Color getColor() {
     switch (alert.type) {
       case AlertType.warning:
-        return Colors.red;
+        return AppColors.red;
       case AlertType.success:
-        return Colors.green;
+        return AppColors.green;
       case AlertType.info:
-        return Colors.blue;
+        return AppColors.blue;
       case AlertType.reminder:
-        return Colors.purple;
+        return AppColors.purple;
     }
   }
 
   @override
   Widget build(BuildContext context) {
     return Container(
-      margin: const EdgeInsets.only(bottom: 16),
-      padding: const EdgeInsets.all(16),
+      margin:  REdgeInsets.only(bottom: 16),
+      padding:  REdgeInsets.all(16),
       decoration: BoxDecoration(
         color: Colors.blue.shade50,
-        borderRadius: BorderRadius.circular(16),
+        borderRadius: BorderRadius.circular(16.r),
       ),
       child: Row(
         children: [
@@ -47,24 +49,24 @@ class AlertCard extends StatelessWidget {
             backgroundColor: getColor().withOpacity(0.15),
             child: Icon(getIcon(), color: getColor()),
           ),
-          const SizedBox(width: 12),
+           SizedBox(width: 12.w),
           Expanded(
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
                 Text(
                   alert.title,
-                  style: const TextStyle(
+                  style:  TextStyle(
                     fontWeight: FontWeight.bold,
-                    fontSize: 16,
+                    fontSize: 16.sp,
                   ),
                 ),
-                const SizedBox(height: 4),
+                 SizedBox(height: 4.h),
                 Text(alert.description),
-                const SizedBox(height: 6),
+                 SizedBox(height: 6.h),
                 Text(
                   alert.time,
-                  style: const TextStyle(color: Colors.grey),
+                  style: const TextStyle(color: AppColors.gray),
                 ),
               ],
             ),

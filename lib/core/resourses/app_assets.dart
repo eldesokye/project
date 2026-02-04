@@ -1,4 +1,6 @@
 abstract class AppAssets {
+  static const String apiRoute =
+      'https://dept-sitting-camp-continental.trycloudflare.com/api/';
   static const String base = "assets/images/";
   static const String onbording1 = "${base}pngegg.png";
   static const String onbording2 = "${base}pngegg (1).png";

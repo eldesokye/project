@@ -6,7 +6,7 @@ class AlertsCubit extends Cubit<AlertsState> {
   AlertsCubit() : super(AlertsInitial());
 
   void loadAlerts() {
-    // 🔹 Mock Data (بدل API)
+   
     final alerts = <AlertModel>[
       AlertModel(
         title: 'Queue Alert',
