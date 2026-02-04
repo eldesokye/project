@@ -67,7 +67,7 @@ class CustomSectionCard extends StatelessWidget {
                 padding: REdgeInsets.only(left: 20, right: 142, bottom: 5),
                 child: Text("89", style: AppTextStyles.black20W500),
               ),
-              Row(
+              const Row(
                 children: [
                   Icon(Icons.timer_outlined, size: 21),
                   Text("8.5 min"),
